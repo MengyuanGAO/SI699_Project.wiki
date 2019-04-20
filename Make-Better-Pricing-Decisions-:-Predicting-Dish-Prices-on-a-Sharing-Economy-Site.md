@@ -14,13 +14,30 @@ The data we have access to for this project is mainly transaction data of Air Ki
 
 ## Pipeline
 There are four main parts of our project, firstly we did some Exploratory Data Analysis for initial feature selection and correlation analysis. Then the main part, model setup and improvement, including model selection, parameter tuning, feature selection, and we also try to use collaborative filtering to get better performance, and also error analysis. Then we tried to integrate all of these and also did some complementary exploration to provide better pricing recommendations.
-![](https://drive.google.com/open?id=1wNhzsC34Wwt__yi78zCL0qCWDDpnEfaw)
 
-# Phase One: Exploratory Data Analysis
-# Phase Two: Model Fitting
-## Part 1: Model Setup and Improvement
-## Part 2: Collaborative Filtering
-# Phase Three: Model Integration and Performance
-# Phase Four: Complimentary Exploration Analysis
+<a href="url"><img src="https://github.com/MengyuanGAO/SI699_Project/blob/master/images/pipeline.png" align="centre" height="250" width="600" ></a>
+
+# Project Implementation
+## Phase One: Exploratory Data Analysis
+So the first phase of this project is conducting some Exploratory Data Analysis to fully understand the datasets, including analysing each features to pick those features that we thought might have an impact on our predictor and also looked into their correlations. 
+
+<a href="url"><img src="https://github.com/MengyuanGAO/SI699_Project/blob/master/images/correlation.png" height="400" width="400" alt="Feature Correlations" ></a>
+
+<a href="url"><img src="https://github.com/MengyuanGAO/SI699_Project/blob/master/images/Features.png" height="170" width="1000" alt="Feature Construction" ></a>
+
+## Phase Two: Model Fitting
+### Part 1: Model Setup and Improvement
+The first part of model fitting is setup the model and we did a lot of explorations to improve it. Firstly, we tried different algorithms to see which has the best performance, such as Linear Regression, Ridge Regression, Lasso Regression, Polynomial Regression, Decision Tree, Random Forest, and it turns out Random Forest model works the best.
+
+Then we applied different parameter tuning methods such as Grid Search and Randomized Search and got the parameters that gave the best performance. For feature selection, we tried we tried Grid Search Feature Importance, Chi-square, Recursive Feature Elimination(RFE) and Principal Component Analysis(PCA), and it turned out PCA works out quite well. Therefore, by doing this, we got the best model, best parameters and best features for our prediction. 
+
+
+
+
+
+
+### Part 2: Collaborative Filtering
+## Phase Three: Model Integration and Performance
+## Phase Four: Complimentary Exploration Analysis
 
 # Conclusions & Achievement
