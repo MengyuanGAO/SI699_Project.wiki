@@ -9,9 +9,9 @@ The main problem here is to help the kitchens to decide whether they priced thei
 
 To evaluate the performance of our prediction model, we decided to use RMSE(Root Mean Square Error) as our main metric, which can be interpreted as the standard deviation of the prediction errors, so that we can see how concentrated the data is around the line of best fit.
 
-
-
 ## Data Overview
+The data we have access to for this project is mainly transaction data of Air Kitchen, a sharing economy site, including 2 million users, all transactions and profiles as well as 3 months behavioral log. Overall, we mainly used three datasets, i.e., the dish info dataset(380k records), the kitchen info dataset(165k records), and the order info dataset(1.05 million records).
+
 ## Pipeline
 
 # Phase One: Exploratory Data Analysis
