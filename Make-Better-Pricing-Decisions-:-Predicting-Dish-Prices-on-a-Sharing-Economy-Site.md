@@ -23,7 +23,7 @@ So the first phase of this project is conducting some Exploratory Data Analysis 
 
 <a href="url"><img src="https://github.com/MengyuanGAO/SI699_Project/blob/master/images/correlation.png" height="400" width="400" alt="Feature Correlations" ></a>
 
-<a href="url"><img src="https://github.com/MengyuanGAO/SI699_Project/blob/master/images/Features.png" height="150" width="1000" alt="Feature Construction" ></a>
+<a href="url"><img src="https://github.com/MengyuanGAO/SI699_Project/blob/master/images/Features.png" height="120" width="1000" alt="Feature Construction" ></a>
 
 ## Phase Two: Model Fitting
 ### Part 1: Model Setup and Improvement
