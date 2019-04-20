@@ -1,5 +1,3 @@
-Welcome to the SI699_Project wiki!
-
 # Project Overview
 ## Motivation
 ## Problem Definition
