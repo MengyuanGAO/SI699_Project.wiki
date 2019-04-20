@@ -14,6 +14,7 @@ The data we have access to for this project is mainly transaction data of Air Ki
 
 ## Pipeline
 There are four main parts of our project, firstly we did some Exploratory Data Analysis for initial feature selection and correlation analysis. Then the main part, model setup and improvement, including model selection, parameter tuning, feature selection, and we also try to use collaborative filtering to get better performance, and also error analysis. Then we tried to integrate all of these and also did some complementary exploration to provide better pricing recommendations.
+![](https://drive.google.com/open?id=1wNhzsC34Wwt__yi78zCL0qCWDDpnEfaw)
 
 # Phase One: Exploratory Data Analysis
 # Phase Two: Model Fitting
