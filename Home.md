@@ -1,44 +1,45 @@
 # Make Better Pricing Decisions : Predicting Dish Prices on a Sharing Economy Site
+2019 WINTER SI-699
 
-# Project Overview
-## Motivation
+Maintained by [Liangyi Murong](github.com/mrly16) and [Mengyuan Gao](github.com/MengyuanGAO)
+
+Last Updated: April 25, 2019
+
+## Project Overview
+### Motivation
 In a nut shell, this project tried to predict the dish prices for different kitchens on a sharing economy site and then provide some dish pricing recommendations to those kitchens to help them improve their business, because pricing is one of the most important decisions a marketer can make since it is the single greatest lever you have to improve profitability.
 
 Specifically, we want to use machine learning techniques to predict dish prices using dish, kitchen and order information at a large scale, and then provide pricing recommendations to help the kitchens make better pricing strategies and help the business grow.
 
-## Problem Definition
+### Problem Definition
 The main problem here is to help the kitchens to decide whether they priced their dishes reasonably and make better pricing decisions for their new dishes. So specifically, the prediction task for this project can be defined as, given a new dish for a specific kitchen, we want to predict its price based on other similar dishes and similar kitchens’ information.
 
 To evaluate the performance of our prediction model, we decided to use RMSE(Root Mean Square Error) as our main metric, which can be interpreted as the standard deviation of the prediction errors, so that we can see how concentrated the data is around the line of best fit.
 
-## Data Overview
+### Data Overview
 The data we have access to for this project is mainly transaction data of Air Kitchen, a sharing economy site, including 2 million users, all transactions and profiles as well as 3 months behavioral log. Overall, we mainly used three datasets, i.e., the dish info dataset(380k records), the kitchen info dataset(165k records), and the order info dataset(1.05 million records).
 
-## Pipeline
+### Pipeline
 There are four main parts of our project, firstly we did some Exploratory Data Analysis for initial feature selection and correlation analysis. Then the main part, model setup and improvement, including model selection, parameter tuning, feature selection, and we also try to use collaborative filtering to get better performance, and also error analysis. Then we tried to integrate all of these and also did some complementary exploration to provide better pricing recommendations.
 
 <a href="url"><img src="https://github.com/MengyuanGAO/SI699_Project/blob/master/images/pipeline.png" align="centre" height="250" width="600" ></a>
 
-# Project Implementation
-## Phase One: Exploratory Data Analysis
+## Project Implementation
+### Phase One: Exploratory Data Analysis
 So the first phase of this project is conducting some Exploratory Data Analysis to fully understand the datasets, including analysing each features to pick those features that we thought might have an impact on our predictor and also looked into their correlations. 
 
 <a href="url"><img src="https://github.com/MengyuanGAO/SI699_Project/blob/master/images/correlation.png" height="400" width="400" alt="Feature Correlations" ></a>
 
 <a href="url"><img src="https://github.com/MengyuanGAO/SI699_Project/blob/master/images/Features.png" height="120" width="1000" alt="Feature Construction" ></a>
 
-## Phase Two: Model Fitting
-### Part 1: Model Setup and Improvement
+### Phase Two: Model Fitting
+#### Model Setup and Improvement
 The first part of model fitting is setup the model and we did a lot of explorations to improve it. Firstly, we tried different algorithms to see which has the best performance, such as Linear Regression, Ridge Regression, Lasso Regression, Polynomial Regression, Decision Tree, Random Forest, and it turns out Random Forest model works the best.
 
 Then we applied different parameter tuning methods such as Grid Search and Randomized Search and got the parameters that gave the best performance. For feature selection, we tried we tried Grid Search Feature Importance, Chi-square, Recursive Feature Elimination(RFE) and Principal Component Analysis(PCA), and it turned out PCA works out quite well. Therefore, by doing this, we got the best model, best parameters and best features for our prediction. 
 
 
 
-
-
-
-### Part 2: Collaborative Filtering
 #### Dish Name Matching
 The intuition behind this approach is that dishes with same names should have similar prices, because they are basically the same things. For instance, knowing the prices of all the other _buttermilk fried chicken_ would certainly help to determine a new dish named _buttermilk fried chicken_. So our initial attempt was to predict the test data using the mean price of different unique dish names.
 
@@ -56,12 +57,12 @@ Similarly, it is also helpful to know the prices of all the other dishes in the 
 
 <a href="url"><img src="https://github.com/MengyuanGAO/SI699_Project/blob/master/images/ktichen_formula.PNG" width="300" alt="Feature Correlations" ></a>
 
-## Phase Three: Model Integration and Performance
+### Phase Three: Model Integration and Performance
 
 Our hybrid system for price suggestion consists of two parts: the tuned Random Forest model in Phase Two serves as a base, and the results of collaborative filtering are added as features to contribute to the overall improvement of the model. 
 
 <a href="url"><img src="https://github.com/MengyuanGAO/SI699_Project/blob/master/images/model_architecture.PNG" width="400" alt="Feature Correlations" ></a>
 
-## Phase Four: Complimentary Exploration Analysis
+### Phase Four: Complimentary Exploration Analysis
 
-## Conclusions & Achievement
+### Conclusions & Achievement
