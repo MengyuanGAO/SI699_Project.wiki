@@ -37,6 +37,13 @@ Then we applied different parameter tuning methods such as Grid Search and Rando
 
 
 ### Part 2: Collaborative Filtering
+### Dish Name Matching
+The intuition behind this approach is that dishes with same names should have similar prices, because they are basically the same things. For instance, knowing the price of all the other **buttermilk fried chicken** would certainly help to determine a new dish named **buttermilk fried chicken**.
+
+
+
+### Kitchen Matching
+### Part 1: Model Setup and Improvement
 ## Phase Three: Model Integration and Performance
 ## Phase Four: Complimentary Exploration Analysis
 
