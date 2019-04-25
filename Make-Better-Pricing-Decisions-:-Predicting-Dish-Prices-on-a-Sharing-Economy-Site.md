@@ -52,7 +52,7 @@ Similarly, it is also helpful to know the prices of all the other dishes in the 
 <a href="url"><img src="https://github.com/MengyuanGAO/SI699_Project/blob/master/images/bias_terms.PNG" width="400" alt="Feature Correlations" ></a>
 
 
-<a href="url"><img src="https://github.com/MengyuanGAO/SI699_Project/blob/master/images/ktichen_formula.PNG" width="400" alt="Feature Correlations" ></a>
+<a href="url"><img src="https://github.com/MengyuanGAO/SI699_Project/blob/master/images/ktichen_formula.PNG" width="300" alt="Feature Correlations" ></a>
 
 ### Part 1: Model Setup and Improvement
 ## Phase Three: Model Integration and Performance
