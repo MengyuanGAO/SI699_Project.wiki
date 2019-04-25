@@ -1,3 +1,5 @@
+# Make Better Pricing Decisions : Predicting Dish Prices on a Sharing Economy Site
+
 # Project Overview
 ## Motivation
 In a nut shell, this project tried to predict the dish prices for different kitchens on a sharing economy site and then provide some dish pricing recommendations to those kitchens to help them improve their business, because pricing is one of the most important decisions a marketer can make since it is the single greatest lever you have to improve profitability.
