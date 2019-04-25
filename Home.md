@@ -68,4 +68,5 @@ Our hybrid system for price suggestion consists of two parts: the tuned Random F
 We created a system of suggesting the price of new dishes based on available dish, user and kitchen information. The project was a cold start problem without sufficient and accurate information, but we managed to break down the problem into solvable parts and improved the model performance step by step. In reality, pricing a new dish will also rely on the marketing strategies and restrictions of the kitchens, which cannot be measured. So, the recommendation our systems provides were the outcome of our best understanding of the available data, and will somehow differs from the truth at some circumstances. 
 
 <br>
+
 _We thank Professor Mei and his PhD student Teng Ye for the mentorship._
