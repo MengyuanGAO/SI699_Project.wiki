@@ -44,10 +44,12 @@ However, the approach appeared to be naive, and it fails to function when the di
 
 To deal with this problem, we assumed that the most determinative factor we can get from the dish name is the ingredient of the dish. We developed a pipeline to tokenize the dish names and filtered out the noun tokens. The mean price of these tokens can be considered as mean price of the ingredients.
 
+<a href="url"><img src="https://github.com/MengyuanGAO/SI699_Project/blob/master/images/dish_name_matching.png" height="400" width="400" alt="Feature Correlations" ></a>
+
 #### Kitchen Matching
 Similarly, it is also helpful to know the prices of all the other dishes in the kitchen where our new dish is from. So the collaborative filtering with kitchen matching comes mainly from the mean price of the dishes from kitchens. Additionally, the city where the kitchen is in and the price of staple in the kitchen also help to determine how different the kitchen is comparing to the others. So we added two bias terms _city bias_ and _staple price bias_ to the prediction.
 
-
+<a href="url"><img src="https://github.com/MengyuanGAO/SI699_Project/blob/master/images/bias_terms.png" height="400" width="400" alt="Feature Correlations" ></a>
 
 ### Part 1: Model Setup and Improvement
 ## Phase Three: Model Integration and Performance
