@@ -56,8 +56,10 @@ Similarly, it is also helpful to know the prices of all the other dishes in the 
 
 ## Phase Three: Model Integration and Performance
 
+Our hybrid system for price suggestion consists of two parts: the tuned Random Forest model in Phase Two serves as a base, and the results of collaborative filtering are added as features to contribute to the overall improvement of the model. 
+
 <a href="url"><img src="https://github.com/MengyuanGAO/SI699_Project/blob/master/images/model_architecture.PNG" width="400" alt="Feature Correlations" ></a>
 
 ## Phase Four: Complimentary Exploration Analysis
 
-# Conclusions & Achievement
+## Conclusions & Achievement
