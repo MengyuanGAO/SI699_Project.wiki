@@ -1,7 +1,7 @@
 # Make Better Pricing Decisions : Predicting Dish Prices on a Sharing Economy Site
 2019 WINTER SI-699
 
-Maintained by [Liangyi Murong](github.com/mrly16) and [Mengyuan Gao](github.com/MengyuanGAO)
+Maintained by [Liangyi Murong](https://github.com/mrly16) and [Mengyuan Gao](https://github.com/MengyuanGAO)
 
 Last Updated: April 25, 2019
 
