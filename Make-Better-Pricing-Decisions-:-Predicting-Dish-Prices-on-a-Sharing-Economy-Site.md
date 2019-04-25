@@ -54,8 +54,10 @@ Similarly, it is also helpful to know the prices of all the other dishes in the 
 
 <a href="url"><img src="https://github.com/MengyuanGAO/SI699_Project/blob/master/images/ktichen_formula.PNG" width="300" alt="Feature Correlations" ></a>
 
-### Part 1: Model Setup and Improvement
 ## Phase Three: Model Integration and Performance
+
+<a href="url"><img src="https://github.com/MengyuanGAO/SI699_Project/blob/master/images/model_architecture.PNG" width="600" alt="Feature Correlations" ></a>
+
 ## Phase Four: Complimentary Exploration Analysis
 
 # Conclusions & Achievement
