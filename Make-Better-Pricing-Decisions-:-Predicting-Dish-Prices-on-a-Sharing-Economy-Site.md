@@ -56,7 +56,7 @@ Similarly, it is also helpful to know the prices of all the other dishes in the 
 
 ## Phase Three: Model Integration and Performance
 
-<a href="url"><img src="https://github.com/MengyuanGAO/SI699_Project/blob/master/images/model_architecture.PNG" width="500" alt="Feature Correlations" ></a>
+<a href="url"><img src="https://github.com/MengyuanGAO/SI699_Project/blob/master/images/model_architecture.PNG" width="400" alt="Feature Correlations" ></a>
 
 ## Phase Four: Complimentary Exploration Analysis
 
