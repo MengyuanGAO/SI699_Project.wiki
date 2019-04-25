@@ -63,6 +63,9 @@ Our hybrid system for price suggestion consists of two parts: the tuned Random F
 
 <a href="url"><img src="https://github.com/MengyuanGAO/SI699_Project/blob/master/images/model_architecture.PNG" width="400" alt="Feature Correlations" ></a>
 
-### Phase Four: Complimentary Exploration Analysis
-
 ### Conclusions & Achievement
+
+Created a system of suggesting the price of new dishes based on available dish, user and kitchen information
+
+<br>
+_We thank Professor Mei and his PhD student Teng Ye for the mentorship._
