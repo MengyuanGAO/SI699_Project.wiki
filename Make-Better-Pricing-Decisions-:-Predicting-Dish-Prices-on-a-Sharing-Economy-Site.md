@@ -37,12 +37,18 @@ Then we applied different parameter tuning methods such as Grid Search and Rando
 
 
 ### Part 2: Collaborative Filtering
-### Dish Name Matching
-The intuition behind this approach is that dishes with same names should have similar prices, because they are basically the same things. For instance, knowing the price of all the other **buttermilk fried chicken** would certainly help to determine a new dish named **buttermilk fried chicken**.
+#### Dish Name Matching
+The intuition behind this approach is that dishes with same names should have similar prices, because they are basically the same things. For instance, knowing the prices of all the other _buttermilk fried chicken_ would certainly help to determine a new dish named _buttermilk fried chicken_. So our initial attempt was to predict the test data using the mean price of different unique dish names.
+
+However, the approach appeared to be naive, and it fails to function when the dish names have very minor difference. For example, it recognized _buttermilk fried chicken_ and _homestyle fried chicken_ as completely different dishes, though they might have very similar prices because they are similar to each others in nature. 
+
+To deal with this problem, we assumed that the most determinative factor we can get from the dish name is the ingredient of the dish. We developed a pipeline to tokenize the dish names and filtered out the noun tokens. The mean price of these tokens can be considered as mean price of the ingredients.
+
+#### Kitchen Matching
+Similarly, it is also helpful to know the prices of all the other dishes in the kitchen where our new dish is from. So the collaborative filtering with kitchen matching comes mainly from the mean price of the dishes from kitchens. Additionally, the city where the kitchen is in and the price of staple in the kitchen also help to determine how different the kitchen is comparing to the others. So we added two bias terms _city bias_ and _staple price bias_ to the prediction.
 
 
 
-### Kitchen Matching
 ### Part 1: Model Setup and Improvement
 ## Phase Three: Model Integration and Performance
 ## Phase Four: Complimentary Exploration Analysis
